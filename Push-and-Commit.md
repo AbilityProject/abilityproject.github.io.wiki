@@ -1,4 +1,5 @@
 Push and commit the changes:
+
 1. Running “Git status” will let you know if there are any changes on your machine that are not on the global repository.
 2. To add those changes to the global repository run the following commands
 3. Git add .
