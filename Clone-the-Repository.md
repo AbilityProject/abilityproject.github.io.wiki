@@ -1,4 +1,5 @@
 To clone the git repository onto your desktop:
+
 1. Go to your Applications folder.
 2. Select Utilities near the bottom.
 3. Then click on Terminal (the icon is a scary-looking black box).
