@@ -1,11 +1,12 @@
 Welcome to the abilityproject.github.io wiki!
 
 Steps:
+
 1. Download and install a text editor.
 2. Clone the repository or pull from it.
 3. Locate the files you want to edit on your hard drive.
-5. Edit the intended html files.
-6. Add, commit, and push the changes.
+4. Edit the intended html files.
+5. Add, commit, and push the changes.
 
 The other pages on the wiki have more thorough instructions.
 
